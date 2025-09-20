@@ -1,0 +1,109 @@
+/* Container for the accordion */
+.accordion-container {
+    width: 100%;
+    max-width: 720px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Each accordion item styling */
+.accordion-item {
+    margin-bottom: 16px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(9, 9, 9, 0.1);
+    border: 1px solid #e0e0e0;
+    background: #fff;
+}
+.accordion-item:hover{
+    background-color: linear-gradient(90deg, #e00be7 0%, #488eb4 100%);
+    
+}
+
+/* Accordion button styling */
+.accordion-button {
+    display: block;
+    width: 100%;
+    background: linear-gradient(90deg, #e00be7 0%, #488eb4 100%);
+    color: #fff;
+    padding: 16px;
+    text-align: left;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: background 0.3s;
+    border-radius: 0;
+    list-style: none;
+}
+
+/* Change background on hover */
+.accordion-button:hover {
+    background: linear-gradient(90deg, #15c05f 0%, #42f54b 100%);
+}
+
+/* Accordion content area */
+.accordion-content {
+    background: #f5f5f5;
+    padding: 0 16px;
+    border-top: 1px solid #e0e0e0;
+    animation: fadeIn 0.3s;
+}
+
+details[open] .accordion-content {
+    padding: 16px;
+}
+
+details .accordion-button::-webkit-details-marker {
+    display: none;
+}
+
+details .accordion-button {
+    cursor: pointer;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+/* Image inside accordion content */
+.accordion-content img {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+/* Paragraph inside accordion content */
+.accordion-content p {
+    margin-bottom: 16px;
+    font-size: 1em;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Styling the navigation bar */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    background-color: #1976d2;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 20px auto;
+    max-width: 720px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background-color: #1565c0;
+}
